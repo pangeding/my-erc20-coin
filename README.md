@@ -3,7 +3,7 @@
 这是一个使用 `Nextjs15` 以及 `Foundry` 框架制作的 Web3 网页应用的简单demo，教程的视频连接：
 
 **铸造页面（首页）**
-![铸造页面（首页）](./docs-assets/ui-mint-home.png)
+
 
 # 文档汇总
 - 前端部分
