@@ -1,0 +1,13 @@
+# Env
+.env
+.env*.local
+
+# Local chain logs
+.anvil.log
+.anvil.pid
+
+# Misc
+.DS_Store
+
+PROJECT_RESUME_AND_QA.md
+
